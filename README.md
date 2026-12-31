@@ -1,60 +1,71 @@
 # Hi, I'm Ankit 👋
 
-### Electrical Engineering Undergraduate | Robotics Minor | Control Systems • Embedded Systems • Robotics
+### Electrical Engineering Undergraduate | Robotics Minor | Control Systems • Robotics • Embedded Systems
 
-I'm an Electrical Engineering undergraduate at **Tezpur University**, pursuing a minor in Robotics. My interests lie in the intersection of control engineering, embedded systems, and robotics.
+I'm a 3rd-year Electrical Engineering undergraduate at **Tezpur University**, pursuing a Minor in Robotics.
 
-I enjoy understanding engineering concepts through mathematical modelling, simulation, programming, and practical implementation. I'm currently developing my skills in control systems, embedded programming, and robotic system design.
+I'm interested in applying electrical engineering, mathematical modelling, programming and control concepts to develop robotic and embedded systems. I enjoy learning through simulation, experimentation and practical projects.
 
 ## 🔧 Technical Skills
 
-- **Programming Languages:** C, C++
+- **Programming:** C, C++
 - **Embedded Platforms:** Arduino, ESP32
-- **Engineering & Simulation Tools:** MATLAB, Simulink, LTspice
+- **Engineering Tools:** MATLAB, Simulink, LTspice
 - **Core Areas:** Control Systems, Robotics, Embedded Systems, System Modelling
 
 ## 🚀 Projects
 
-### 1. Planar 3-DOF Robotic Arm
+### 1. Human Upper Limb Kinematics — Academic Project
 
-A simulation-based project exploring the kinematics and control of a three-degree-of-freedom robotic manipulator.
+A MATLAB-based academic project exploring the planar movement of the human upper limb, from shoulder to wrist, using a 3-DOF kinematic model.
 
-- Developed a 3-DOF planar robotic arm model.
-- Implemented forward kinematics.
-- Explored inverse kinematics.
-- Programmed joint movements to trace my name.
-- Exploring PID control and state-space modelling for robotic motion control.
+- Developed a simplified three-joint planar model.
+- Studied forward kinematics and joint-to-end-effector motion.
+- Implemented a MATLAB animation to visualise arm movement.
+- Explored Denavit–Hartenberg (DH) parameters and transformation matrices.
 
-**Tools:** MATLAB / Simulink
+**Tools:** MATLAB
 
-### 2. Arduino & Embedded Systems Learning
+### 2. Planar 3-DOF Robotic Arm
 
-A collection of practical experiments and implementations while learning microcontroller programming and embedded systems fundamentals.
+A simulation-based project focused on the kinematic modelling and motion control of a three-link robotic manipulator with revolute joints.
+
+- Developed a planar 3R robotic arm model.
+- Implemented forward and inverse kinematics.
+- Generated end-effector trajectories to draw my name.
+- Implemented joint-level PID control.
+- Explored state-space modelling and Simscape Multibody simulation.
+
+**Tools:** MATLAB, Simulink, Simscape Multibody
+
+### 3. Arduino & Embedded Systems Learning
+
+A collection of practical experiments documenting my learning journey in microcontroller programming and embedded systems.
 
 - C/C++ programming fundamentals.
 - Digital and analog input/output interfacing.
-- Functions, arrays, and control structures.
-- Interrupts, timers, and encoder interfacing.
+- Functions, arrays and control structures.
 - Arduino and ESP32 experimentation.
+- Exploring sensors and hardware interfacing.
 
-[Explore Arduino Learning Repository](https://github.com/ankitaak6/Arduino_learning)
+**Repository:** [Arduino Learning](https://github.com/ankitaak6/Arduino_learning)
 
 ## 📚 Currently Learning
 
-- **Control Engineering:** System modelling, feedback control, PID control, and state-space methods.
-- **Robotics:** Robot kinematics, dynamics, and motion control.
-- **Embedded Systems:** Embedded C, ARM-based microcontrollers, and peripheral interfacing.
-- **Programming:** C++, data structures, and algorithms.
-- **Simulation:** MATLAB/Simulink and dynamic system modelling.
+- **Control Engineering:** PID, feedback control and state-space methods.
+- **Robotics:** Kinematics, dynamics and motion control.
+- **Embedded Systems:** Embedded C and microcontroller interfacing.
+- **Programming:** C++, data structures and algorithms.
+- **Simulation:** MATLAB, Simulink and robotic system modelling.
 
 ## 🎯 Areas of Interest
 
+- Robotics and Autonomous Mobile Robotics (AMR)
 - Control Systems and Motion Control
 - Embedded Systems and Firmware Development
-- Robotics and Autonomous Systems
-- Modelling, Simulation, and System Design
+- Modelling, Simulation and Automation
 
 ## 📫 Connect With Me
 
 - **GitHub:** [ankitaak6](https://github.com/ankitaak6)
-- **LinkedIn:** [Add your LinkedIn profile URL](YOUR_LINKEDIN_URL)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/ankitaak6/)
