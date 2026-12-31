@@ -1,6 +1,6 @@
 # Hi, I'm Ankit 👋
 
-### Electrical Engineering Undergraduate | Robotics | Control Systems | Embedded Systems
+### EE Undergraduate | Robotics Minor | Interested in Control Systems, Robotics, Motion Control & Embedded Systems | Learning by Building
 
 I'm an Electrical Engineering undergraduate at Tezpur University, with a minor in Robotics. I'm interested in developing practical engineering solutions through programming, control systems, robotics and embedded technologies.
 
