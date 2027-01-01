@@ -69,8 +69,8 @@ A collection of experiments and implementations documenting my progress in embed
 
 ## 📜 Certifications & Workshops
 
-- Electronic Systems Design: Hands-on Circuits and PCB Design with CAD Software — NPTEL (83/100)
-- Introduction to Internet of Things — NPTEL (88/100)
+- Electronic Systems Design: Hands-on Circuits and PCB Design with CAD Software — NPTEL
+- Introduction to Internet of Things — NPTEL
 - ROS 2 Workshop — Reddix Robotics
 
 ## 🤝 Connect With Me
