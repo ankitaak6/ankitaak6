@@ -83,7 +83,7 @@ A collection of experiments and implementations documenting my progress in embed
 
 ## 🤝 Connect With Me
 
-- **GitHub:** [ankitaak6](https://github.com/ankitaak6)
+- **E-mail:** [ankitaak693@gmail.com](ankitaak693@gmail.com)
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/ankitaak6/)
 
 ---
