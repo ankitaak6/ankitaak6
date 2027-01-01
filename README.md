@@ -29,15 +29,23 @@ A 3-DOF planar kinematic model representing human upper limb movement from shoul
 - Explored coordinate transformations and robotic kinematics.
 
 ### 2. Planar 3-DOF Robotic Arm
-**Robotics Simulation & Control | MATLAB, Simulink, Simscape Multibody**
+**Modelling, Simulation & PID Control | MATLAB, Simulink, Simscape Multibody**
 
-A simulation-based project focused on modelling and controlling a three-link planar robotic manipulator.
+Developed and simulated a 3-link planar robotic manipulator to study its kinematics, dynamics and joint-level motion control.
 
-- Developed a three-revolute-joint (3R) robotic arm model.
-- Implemented forward and inverse kinematics.
-- Generated end-effector trajectories to draw my name.
-- Developed joint-level PID controllers for trajectory tracking.
-- Explored state-space modelling and Simscape Multibody simulation.
+- Implemented forward and inverse kinematics and trajectory generation.
+- Explored dynamic modelling and built the robot in Simscape Multibody.
+- Designed three PID controllers for joint trajectory tracking.
+- Analysed joint responses and Cartesian trajectory tracking.
+- Generated an end-effector trajectory to draw **"ANKIT"**.
+
+**Simulation Results:**
+- Cartesian Tracking RMSE: **0.60 mm**
+- Maximum Cartesian Tracking Error: **3.05 mm**
+
+**Next Steps:** Exploring Computed Torque Control (CTC) and Sliding Mode Control (SMC) to compare their performance with PID control.
+
+📂 **[View Project & Documentation](https://github.com/ankitaak6/Planar-3R-Robotic-Arm)**
 
 ### 3. Arduino & Embedded Systems Learning
 **Personal Learning Repository | C/C++, Arduino**
